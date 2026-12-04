@@ -30,22 +30,6 @@ I'm **Halim Suryana**, a student at **Universitas Pasundan**, Indonesia. I'm lea
 | [Company Profile](https://github.com/HalimSuryana/itw2024_project2_243040051) | Company profile website, final assignment | HTML |
 | [PW 2025 Final Project](https://github.com/HalimSuryana/pw2025_tubes_243040051) | Final course project | PHP |
 
-## 📈 GitHub Stats
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=HalimSuryana&theme=tokyonight&hide_border=true" alt="GitHub streak">
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=HalimSuryana&theme=tokyo-night&hide_border=true" alt="Contribution graph" width="100%">
-</p>
-
-## 🐍 Contribution Snake
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/HalimSuryana/HalimSuryana/output/snake.svg" alt="Contribution snake" width="100%">
-</p>
-
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:161029,100:8B5CF6&height=120&section=footer" alt="" width="100%">
 </p>
