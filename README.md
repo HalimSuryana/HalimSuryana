@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=8B5CF6&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Halim+Suryana+%F0%9F%91%8B;Student+at+Universitas+Pasundan;Code+%E2%80%A2+Build+%E2%80%A2+Learn" alt="Typing animation">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=8B5CF6&center=true&vCenter=true&width=600&lines=Hi%2C+I'm+Halim+Suryana+%F0%9F%91%8B;Web+Developer+%26+UI%2FUX+Designer;Student+at+Universitas+Pasundan;Code+%E2%80%A2+Build+%E2%80%A2+Learn" alt="Typing animation">
 </p>
 
 <p align="center">
@@ -17,10 +17,11 @@
 
 Hi! I'm **Halim Suryana**, a student at **Universitas Pasundan**, Indonesia.
 
-I enjoy building websites and turning ideas into something people can actually use. I'm still learning, and I try to get a little better with every project.
+I enjoy designing interfaces and building websites, turning ideas into something people can actually use. I'm still learning, and I try to get a little better with every project.
 
 - 🎓 Student at Universitas Pasundan
-- 💻 Interested in web development
+- 💻 Web Developer & UI/UX Designer on campus
+- 🎨 Designing interfaces and prototypes with Figma
 - 🌱 Improving my skills in JavaScript, PHP, and Laravel
 - 🎬 Find me on Instagram, YouTube, and TikTok
 - 📫 Reach me at **halimsuryana23@gmail.com**
@@ -29,14 +30,14 @@ I enjoy building websites and turning ideas into something people can actually u
 ## 🛠️ Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,java,php,laravel,react,nextjs,nodejs,mysql,vscode,eclipse&perline=6" alt="Tech stack">
+  <img src="https://skillicons.dev/icons?i=html,css,js,java,php,laravel,react,nextjs,nodejs,mysql,vscode,eclipse,figma&perline=7" alt="Tech stack">
 </p>
 
 ## 🚀 What I'm Up To
 
 <table align="center">
   <tr>
-    <td align="center" width="33%">💻<br><b>Building</b><br>Websites for coursework and practice</td>
+    <td align="center" width="33%">🎨<br><b>Designing & Building</b><br>Interfaces in Figma and websites in code</td>
     <td align="center" width="33%">🌱<br><b>Learning</b><br>JavaScript, PHP, and Laravel</td>
     <td align="center" width="33%">🎬<br><b>Sharing</b><br>Content on YouTube and TikTok</td>
   </tr>
@@ -55,6 +56,14 @@ I enjoy building websites and turning ideas into something people can actually u
 | [Portfolio Website](https://github.com/HalimSuryana/itw2024_project1_243040051) | Portfolio website coursework | HTML |
 | [Company Profile](https://github.com/HalimSuryana/itw2024_project2_243040051) | Company profile website, final assignment | HTML |
 | [PW 2025 Final Project](https://github.com/HalimSuryana/pw2025_tubes_243040051) | Final course project | PHP |
+
+<!-- Hapus baris pembuka dan penutup komentar ini setelah design1.png di-upload dan LINK_FIGMA diganti
+## 🎨 UI Design
+
+<p align="center">
+  <a href="LINK_FIGMA"><img src="./design1.png" alt="UI design" width="70%"></a>
+</p>
+-->
 
 ## 🤝 Let's Connect
 
