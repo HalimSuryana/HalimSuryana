@@ -14,7 +14,15 @@
 
 ## ✦ About Me
 
-I'm **Halim Suryana**, a student at **Universitas Pasundan**, Indonesia. I'm learning by building websites and sharing the journey here.
+Hi! I'm **Halim Suryana**, a student at **Universitas Pasundan**, Indonesia.
+
+I enjoy building websites and turning ideas into something people can actually use. I'm still learning, and I try to get a little better with every project.
+
+- 🎓 Student at Universitas Pasundan
+- 💻 Interested in web development
+- 🌱 Improving my skills in JavaScript, PHP, and Laravel
+- 🎬 Find me on Instagram, YouTube, and TikTok
+- ⚡ Motto: **Code • Build • Learn**
 
 ## 🛠️ Tech Stack
 
