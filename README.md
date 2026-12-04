@@ -21,7 +21,7 @@ I enjoy designing interfaces and building websites, turning ideas into something
 
 - 🎓 Student at Universitas Pasundan
 - 💻 Web Developer & UI/UX Designer on campus
-- 🎨 Designing with Figma and Canva
+- 🎨 Designing interfaces and prototypes with Figma
 - 🌱 Improving my skills in JavaScript, PHP, and Laravel
 - 🎬 Find me on Instagram, YouTube, and TikTok
 - 📫 Reach me at **halimsuryana23@gmail.com**
@@ -31,10 +31,6 @@ I enjoy designing interfaces and building websites, turning ideas into something
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=html,css,js,java,php,laravel,react,nextjs,nodejs,mysql,vscode,eclipse,figma&perline=7" alt="Tech stack">
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge" alt="Canva">
 </p>
 
 ## 🚀 What I'm Up To
